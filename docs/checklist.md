@@ -27,24 +27,31 @@
 
 - [X] **ID1:** Estruturou o PRD e o SDD (Diagrama Mermaid) de forma clara, utilizando a IA para modelar o negócio.
   > No ID1, "SDD" é o *Software Design Document* — neste repositório ele se chama `docs/architecture.md`, porque a sigla já significa Spec-Driven Development (o guia explica).
-- [ ] **ID2:** A aplicação foi estruturada em formato de Monorepo (Front + Back) no GitHub.
+- [x] **ID2:** A aplicação foi estruturada em formato de Monorepo (Front + Back) no GitHub. https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/package.json#L5-L7
 - [X] **ID3:** Mapeou o PRD em Histórias de Usuário no GitHub Projects, criando um backlog rastreável de Issues.
-- [ ] **ID4:** Para as histórias implementadas, registrou no repositório a especificação e o plano derivados da Issue antes da codificação.
-- [ ] **ID5:** Demonstrou domínio do GitHub Flow, isolando features em branches curtas e utilizando Pull Requests para integração na main.
+- [x] **ID4:** Para as histórias implementadas, registrou no repositório a especificação e o plano derivados da Issue antes da codificação. https://github.com/pablo-pereira-dev/GameVault/pull/24/commits
+- [x] **ID5:** Demonstrou domínio do GitHub Flow, isolando features em branches curtas e utilizando Pull Requests para integração na main. https://github.com/pablo-pereira-dev/GameVault/pulls?q=is%3Apr+is%3Aclosed
 
 ## RA2 — Desenvolvimento Backend Assistido por IA
 
-- [ ] **ID6:** O código NestJS mantém separação estrita de camadas arquiteturais (Controllers, Services, Modules).
-- [ ] **ID7:** Aplicou DTOs e ValidationPipes (com whitelist) para blindar as entradas da API.
+- [x] **ID6:** O código NestJS mantém separação estrita de camadas arquiteturais (Controllers, Services, Modules). https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/games/games.controller.ts#L13-L22
+https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/games/games.service.ts#L9-L20
+- [x] **ID7:** Aplicou DTOs e ValidationPipes (com whitelist) para blindar as entradas da API. https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/games/dto/create-game.dto.ts#L4-L44
+https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/app.module.ts#L35-L42
 - [ ] **ID8:** Implementou operações CRUD relacionais utilizando Prisma ORM.
-- [ ] **ID9:** Configurou autenticação JWT e protegeu rotas através de controle de acesso (Roles/Guards).
-- [ ] **ID10:** Padronizou o tráfego com Interceptors para respostas e Exception Filters globais para erros.
+- [x] **ID9:** Configurou autenticação JWT e protegeu rotas através de controle de acesso (Roles/Guards). https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/app.module.ts#L19-L26
+https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/games/games.controller.ts#L13-L22
+- [x] **ID10:** Padronizou o tráfego com Interceptors para respostas e Exception Filters globais para erros. https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/app.module.ts#L27-L34
+https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/src/common/filters/global-exception.filter.ts#L12-L78
 
 ## RA3 — Qualidade de Software e TDD Guiado por IA
 
-- [ ] **ID11:** Orquestrou a IA no fluxo TDD, gerando testes automatizados baseados nas Issues antes da implementação da lógica.
-- [ ] **ID12:** Os testes locais e no pipeline executam com sucesso, cobrindo caminhos de sucesso e erro.
-- [ ] **ID13:** Submeteu o código à revisão de um agente distinto daquele que implementou, usando critérios fixos, e registrou no Pull Request as decisões tomadas sobre os apontamentos.
+- [x] **ID11:** Orquestrou a IA no fluxo TDD, gerando testes automatizados baseados nas Issues antes da implementação da lógica. https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/specs/022-cadastrar-e-entrar/plan.md#L26-L29
+https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/test/auth.e2e-spec.ts#L82-L101
+- [x] **ID12:** Os testes locais e no pipeline executam com sucesso, cobrindo caminhos de sucesso e erro. https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/test/auth.e2e-spec.ts#L82-L86
+https://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/apps/api/test/auth.e2e-spec.ts#L88-L101
+https://github.com/pablo-pereira-dev/GameVault/actions/runs/45061838057
+- [x] **ID13:** Submeteu o código à revisão de um agente distinto daquele que implementou, usando critérios fixos, e registrou no Pull Request as decisões tomadas sobre os apontamentos. http://github.com/pablo-pereira-dev/GameVault/blob/entrega-2/specs/022-cadastrar-e-entrar/reviews/tarefa-02-decisoes-r1.md#L5
 
 ## RA4 — Prototipagem e Integração Frontend
 
